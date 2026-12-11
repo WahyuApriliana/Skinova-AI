@@ -1,0 +1,130 @@
+:root {
+  /* Palet Clinical Clarity - Mode Terang (Default) */
+  --color-primary: #0D9488;
+  --color-primary-hover: #0F766E;
+  --color-tertiary: #F0FDFA;
+  --color-neutral: #1E293B;
+
+  --bg-main: #F8FAFC;
+  --bg-sidebar: #F0FDFA;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #CCFBF1;
+  --bg-input: #FFFFFF;
+
+  --text-primary: #1E293B;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+  --text-on-primary: #FFFFFF;
+
+  --border-color: #CBD5E1;
+  --border-active: #0D9488;
+  --scrollbar-thumb: #CBD5E1;
+  --scrollbar-thumb-hover: #94A3B8;
+
+  --font-heading: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-label: 'Inter', sans-serif;
+
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  background: var(--bg-main);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.dark, [data-theme="dark"] {
+  /* Palet Clinical Clarity - Mode Gelap */
+  --color-primary: #14B8A6;
+  --color-primary-hover: #0D9488;
+  --color-tertiary: #134E4A;
+  --color-neutral: #0F172A;
+
+  --bg-main: #0B1120;
+  --bg-sidebar: #0F172A;
+  --bg-card: #1E293B;
+  --bg-card-hover: #134E4A;
+  --bg-input: #1E293B;
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+  --text-on-primary: #FFFFFF;
+
+  --border-color: #334155;
+  --border-active: #14B8A6;
+  --scrollbar-thumb: #334155;
+  --scrollbar-thumb-hover: #475569;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--bg-main);
+  color: var(--text-primary);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--bg-main);
+  color: var(--text-primary);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+body, input, textarea {
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, .headline {
+  font-family: var(--font-heading);
+}
+
+button, label, .badge {
+  font-family: var(--font-label);
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+::selection {
+  color: #FFFFFF;
+  background: var(--color-primary);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
